@@ -19,9 +19,7 @@ Responder a la pregunta de negocio:
 - |---------- Dataset / Archivo ----------| ---------- Tipo de Información ----------    | ---------- Descripción ----------|
 
 - tablon_analitico.pickle --------> Dataset consolidado --------> Datamart analítico con ventas, clientes y productos |
-- 01_Diseño del proyecto.ipynb --------> Planificación ----------> Contexto, alcance y variables del negocio
-- 02_Creacion del Datamart Analitico.ipynb --------> Procesamiento ---> Limpieza, modelado y construcción del datamart
-- 03_Analisis e Insights.ipynb --------> Exploración --------> Análisis final, KPIs y reportes gráficos
+- ecommerce.db --------> Base de datos original --------> Datos crudos del ecommerce
 
 --- 
 
